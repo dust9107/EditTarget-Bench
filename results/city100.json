@@ -1,0 +1,210 @@
+{
+  "nn-global": {
+    "macro_recall": 0.4699999999999999,
+    "accuracy": 0.47,
+    "groups": {
+      "Abuja": {
+        "correct": 5,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 9,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 3,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 9,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 21,
+        "n": 37
+      }
+    }
+  },
+  "nn-multi": {
+    "macro_recall": 0.7100000000000001,
+    "accuracy": 0.71,
+    "groups": {
+      "Abuja": {
+        "correct": 9,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 18,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 6,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 8,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 30,
+        "n": 37
+      }
+    }
+  },
+  "nn-semantic": {
+    "macro_recall": 0.7,
+    "accuracy": 0.7,
+    "groups": {
+      "Abuja": {
+        "correct": 9,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 19,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 6,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 10,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 26,
+        "n": 37
+      }
+    }
+  },
+  "nn-fusion": {
+    "macro_recall": 0.8,
+    "accuracy": 0.8,
+    "groups": {
+      "Abuja": {
+        "correct": 11,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 21,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 6,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 11,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 31,
+        "n": 37
+      }
+    }
+  },
+  "prototype-global": {
+    "macro_recall": 0.47000000000000003,
+    "accuracy": 0.47,
+    "groups": {
+      "Abuja": {
+        "correct": 3,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 12,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 2,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 8,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 22,
+        "n": 37
+      }
+    }
+  },
+  "prototype-multi": {
+    "macro_recall": 0.77,
+    "accuracy": 0.77,
+    "groups": {
+      "Abuja": {
+        "correct": 11,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 20,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 5,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 9,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 32,
+        "n": 37
+      }
+    }
+  },
+  "prototype-semantic": {
+    "macro_recall": 0.8099999999999999,
+    "accuracy": 0.81,
+    "groups": {
+      "Abuja": {
+        "correct": 12,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 21,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 6,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 11,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 31,
+        "n": 37
+      }
+    }
+  },
+  "prototype-fusion": {
+    "macro_recall": 0.89,
+    "accuracy": 0.89,
+    "groups": {
+      "Abuja": {
+        "correct": 11,
+        "n": 14
+      },
+      "Amsterdam": {
+        "correct": 26,
+        "n": 27
+      },
+      "San Francisco": {
+        "correct": 6,
+        "n": 7
+      },
+      "Santiago": {
+        "correct": 13,
+        "n": 15
+      },
+      "Singapore": {
+        "correct": 33,
+        "n": 37
+      }
+    }
+  }
+}

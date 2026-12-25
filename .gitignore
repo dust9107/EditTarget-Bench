@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+*.py[cod]
+*.npz
+!data/open42.npz
+*.csv
+*.zip
+*.log
+.env*
+/local/
+/predictions/
+/private/

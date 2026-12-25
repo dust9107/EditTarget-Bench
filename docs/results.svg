@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="334" viewBox="0 0 1000 334" role="img" aria-labelledby="title desc">
+<title id="title">EditTarget-Bench • Macro recall for cosine prototypes</title>
+<desc id="desc">The best feature depends on the evaluation protocol. Semantic features lead on Open42. Fusion leads on City100.</desc>
+<rect width="1000" height="334" rx="16" fill="#101f31"/>
+<g font-family="Segoe UI, Arial, sans-serif" fill="#f3f7fb">
+<text x="32" y="38" font-size="16" font-weight="600" letter-spacing="2" fill="#aabfd3">MACRO RECALL  /  COSINE PROTOTYPES</text>
+<text x="967" y="38" font-size="15" text-anchor="end" fill="#aabfd3">5 folds per protocol</text>
+<line x1="32" x2="968" y1="57" y2="57" stroke="#35475a"/>
+<path d="M500 81V304" stroke="#35475a"/>
+<g transform="translate(32 0)"><text y="100" font-size="25" font-weight="700">Open42</text><text x="119" y="99" font-size="16" fill="#9ebefd">Scene holdout  /  Reproducible</text>
+<text y="147" font-size="17" fill="#e1ecf8">Global CLIP</text><rect x="139" y="134" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="134" width="87.96" height="11" rx="5" fill="#9ebefd" opacity="0.59"/><text x="435" y="147" font-size="17" text-anchor="end" fill="#e1ecf8" font-weight="400">40.35%</text>
+<text y="191" font-size="17" fill="#e1ecf8">Multi-view CLIP</text><rect x="139" y="178" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="178" width="120.77" height="11" rx="5" fill="#9ebefd" opacity="0.59"/><text x="435" y="191" font-size="17" text-anchor="end" fill="#e1ecf8" font-weight="400">55.40%</text>
+<text y="235" font-size="17" fill="#e1ecf8">Semantic</text><rect x="139" y="222" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="222" width="179.57" height="11" rx="5" fill="#9ebefd" opacity="1"/><text x="435" y="235" font-size="17" text-anchor="end" fill="#9ebefd" font-weight="700">82.37%</text>
+<text y="279" font-size="17" fill="#e1ecf8">Fusion</text><rect x="139" y="266" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="266" width="166.92" height="11" rx="5" fill="#9ebefd" opacity="0.59"/><text x="435" y="279" font-size="17" text-anchor="end" fill="#e1ecf8" font-weight="400">76.57%</text></g>
+<g transform="translate(532 0)"><text y="100" font-size="25" font-weight="700">City100</text><text x="119" y="99" font-size="16" fill="#64dfbc">City holdout  /  Aggregate only</text>
+<text y="147" font-size="17" fill="#e1ecf8">Global CLIP</text><rect x="139" y="134" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="134" width="102.46" height="11" rx="5" fill="#64dfbc" opacity="0.59"/><text x="435" y="147" font-size="17" text-anchor="end" fill="#e1ecf8" font-weight="400">47%</text>
+<text y="191" font-size="17" fill="#e1ecf8">Multi-view CLIP</text><rect x="139" y="178" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="178" width="167.86" height="11" rx="5" fill="#64dfbc" opacity="0.59"/><text x="435" y="191" font-size="17" text-anchor="end" fill="#e1ecf8" font-weight="400">77%</text>
+<text y="235" font-size="17" fill="#e1ecf8">Semantic</text><rect x="139" y="222" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="222" width="176.58" height="11" rx="5" fill="#64dfbc" opacity="0.59"/><text x="435" y="235" font-size="17" text-anchor="end" fill="#e1ecf8" font-weight="400">81%</text>
+<text y="279" font-size="17" fill="#e1ecf8">Fusion</text><rect x="139" y="266" width="218" height="11" rx="5" fill="#293e54"/><rect x="139" y="266" width="194.02" height="11" rx="5" fill="#64dfbc" opacity="1"/><text x="435" y="279" font-size="17" text-anchor="end" fill="#64dfbc" font-weight="700">89%</text></g>
+</g></svg>
